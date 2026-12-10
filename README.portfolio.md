@@ -12,13 +12,13 @@ StudyBridge verbindet Erklärungen auf Französisch oder Englisch mit deutschen 
 
 ## Projekt ansehen
 
-- [Interaktiver Portfolio-Prototyp](docs/prototype/index.html): fiktives Beispiel, ohne Anmeldung, API-Schlüssel oder echte Kursunterlagen.
+- [Interaktiver Portfolio-Prototyp](https://emilytsague.github.io/Studybridge/): fiktives Beispiel, ohne Anmeldung, API-Schlüssel oder echte Kursunterlagen.
 - [Projektbeschreibung und Architektur](docs/PROJEKT-DE.md)
 - [Entstehung und persönlicher Beitrag](docs/KI-TRANSPARENZ.md)
 - [Installation und technische Dokumentation](README.md)
 - [Tests und dokumentierte Prüfungen](docs/TESTS.md)
 
-Die Vorschau lässt sich nach dem Herunterladen direkt im Browser öffnen. Ein Link auf eine HTML-Datei im GitHub-Repository zeigt zunächst deren Quelltext; für eine öffentliche interaktive Vorschau muss `docs/prototype/` separat statisch bereitgestellt werden.
+Für eine lokale Vorschau öffne nach dem Herunterladen `docs/prototype/index.html` im Browser.
 
 ## Problem und Zielgruppe
 

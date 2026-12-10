@@ -1,15 +1,30 @@
 # StudyBridge
 
-[Portfolio](README.portfolio.md) · [Interaktiver Prototyp](docs/prototype/index.html) · [Entstehung und persönlicher Beitrag](docs/KI-TRANSPARENZ.md)
+[Live-Demo öffnen](https://emilytsague.github.io/Studybridge/) · [Portfolio](README.portfolio.md) · [Testdokumentation](docs/TESTS.md)
 
-StudyBridge ist eine Lernplattform für internationale Studierende mit Deutsch als Standardsprache und Französisch und Englisch als weiteren Lernsprachen. Emily Lucresse Tsague Mboning hat die Anwendung manuell getestet, überprüft und die Oberfläche sowie die endgültigen Funktionen angepasst.
+StudyBridge ist ein mehrsprachiger Lernprototyp für internationale Studierende. Die Demo zeigt einen Lernablauf auf Deutsch und Französisch mit Karteikarten, Quiz und Fortschrittsanzeige. Sie läuft direkt im Browser mit Beispieldaten.
+
+![StudyBridge-Vorschau mit Karteikarte und Quiz](docs/prototype/apercu.png)
+
+## Mein Beitrag
+
+Ich bin Emily Lucresse Tsague Mboning. Mein Schwerpunkt lag auf manuellen Tests, der Prüfung der Benutzeroberfläche und Anpassungen an der Oberfläche und den finalen Funktionen.
+
+Zwei Beispiele aus der [Testdokumentation](docs/TESTS.md):
+
+- **PDF-Import und Speicherung.** Ein 18-seitiges WIM-PDF wurde importiert. Anschließend wurden die Textextraktion und die Speicherung nach dem Neuladen geprüft.
+- **Prüfungsablauf.** Die zeitgesteuerte Prüfung wurde im Browser durchgespielt. Ein separater automatisierter Test prüft die Abgabe nach Ablauf der Zeit.
+
+Die [Dokumentation zum persönlichen Beitrag](docs/KI-TRANSPARENZ.md) erläutert den Einsatz von KI bei der Umsetzung.
+
+## Vollständige Anwendung
 
 Die Anwendung läuft auf einem Node.js-Server. Jedes Konto hat einen eigenen privaten Speicher für importierte Dokumente. Das lokale Animationsstudio bietet die Figuren Aya und Noé, animierte Szenen, ein bearbeitbares Storyboard und HD-Exporte von bis zu sechs Minuten. [Animationsstudio](docs/STUDIO-ANIME.md)
 
 ## Schnellstart
 
 1. Installiere [Node.js](https://nodejs.org/) ab Version 22.13.
-2. Entpacke die ZIP-Datei und öffne das Verzeichnis in Visual Studio Code oder im Terminal.
+2. Klone das Repository oder entpacke die ZIP-Datei. Öffne anschließend das Verzeichnis in Visual Studio Code oder im Terminal.
 3. Doppelklicke unter Windows auf `DEMARRER.cmd` oder führe in PowerShell die folgenden Befehle aus.
 
 ```powershell
