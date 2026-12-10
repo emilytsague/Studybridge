@@ -8,7 +8,14 @@ StudyBridge ist ein mehrsprachiger Lernprototyp für internationale Studierende.
 
 ## Mein Beitrag
 
-Ich bin Emily Lucresse Tsague Mboning. Mein Schwerpunkt lag auf manuellen Tests, der Prüfung der Benutzeroberfläche und Anpassungen an der Oberfläche und den finalen Funktionen. Die [Dokumentation zum persönlichen Beitrag](docs/KI-TRANSPARENZ.md) erläutert auch den Einsatz von KI bei der Umsetzung.
+Ich bin Emily Lucresse Tsague Mboning. Mein Schwerpunkt lag auf manuellen Tests, der Prüfung der Benutzeroberfläche und Anpassungen an der Oberfläche und den finalen Funktionen.
+
+Zwei Beispiele aus der [Testdokumentation](docs/TESTS.md):
+
+- **PDF-Import und Speicherung.** Ein 18-seitiges WIM-PDF wurde importiert. Anschließend wurden die Textextraktion und die Speicherung nach dem Neuladen geprüft.
+- **Prüfungsablauf.** Die zeitgesteuerte Prüfung wurde im Browser durchgespielt. Ein separater automatisierter Test prüft die Abgabe nach Ablauf der Zeit.
+
+Die [Dokumentation zum persönlichen Beitrag](docs/KI-TRANSPARENZ.md) erläutert den Einsatz von KI bei der Umsetzung.
 
 ## Vollständige Anwendung
 
